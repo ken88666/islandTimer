@@ -1,0 +1,2 @@
+# Normalize text line endings to LF in repository; avoid autocrlf differences across machines
+* text=auto
