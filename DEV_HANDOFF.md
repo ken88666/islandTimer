@@ -226,6 +226,12 @@ $env:JAVA_HOME = "<用户目录>\.jdks\jbr-21.0.11"   # 或任意 JDK 17/21
 .\gradlew.bat assembleDebug
 ```
 
+```bash
+# Linux / macOS：等价命令（系统默认 JDK 过新，如 25，与 Gradle 8.11.1 不兼容时同样适用）
+export JAVA_HOME="<JDK 17 或 21 路径>"
+./gradlew assembleDebug   # 亦可用 assembleRelease / bundleRelease
+```
+
 > 工具链升级原因：`setRequestPromotedOngoing` 需要 androidx.core 1.17+，而它要求 compileSdk 36 + AGP 8.9.1+（连带 Gradle 8.11.1 + Kotlin 2.1.0）。
 
 ---

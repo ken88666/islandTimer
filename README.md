@@ -121,6 +121,13 @@ $env:JAVA_HOME = "<JDK 17 或 21 路径>"
 .\gradlew.bat assembleDebug
 ```
 
+```bash
+# Linux / macOS 等价命令；系统默认 JDK 非 17/21 时，
+# 可在 ~/.gradle/gradle.properties 加 org.gradle.java.home=<JDK 路径> 一劳永逸
+export JAVA_HOME="<JDK 17 或 21 路径>"
+./gradlew assembleDebug
+```
+
 发布产物：`assembleRelease` → `app/build/outputs/apk/release/`（小米/自签渠道用 APK）；
 `bundleRelease` → `app/build/outputs/bundle/release/`（Google Play 用 AAB）。
 
